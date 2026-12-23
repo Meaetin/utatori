@@ -1,0 +1,19 @@
+{
+  "name": "utatori",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "test": "node --test test/*.test.js",
+    "deploy": "wrangler deploy",
+    "local": "node scripts/local.js",
+    "test:browser": "node --test test/browser.mjs test/video-browser.mjs test/search-browser.mjs",
+    "build:morph": "node scripts/build-morph.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "kuromoji": "^0.1.2",
+    "playwright": "^1.66.1",
+    "wrangler": "^4.177.0"
+  }
+}

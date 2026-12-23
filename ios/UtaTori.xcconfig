@@ -1,0 +1,3 @@
+UTATORI_BUNDLE_ID = com.example.utatori
+UTATORI_WORKER_HOST = utatori.example.invalid
+#include? "Local.xcconfig"

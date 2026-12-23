@@ -1,0 +1,16 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "utatori",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "vars": { "IOS_ONLY": "true" },
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": true },
+  "ai": { "binding": "AI" },
+  "ratelimits": [
+    { "name": "LOGIN_LIMIT", "namespace_id": "11211", "simple": { "limit": 8, "period": 60 } },
+    { "name": "AI_LIMIT", "namespace_id": "11212", "simple": { "limit": 35, "period": 60 } },
+    { "name": "VIDEO_LIMIT", "namespace_id": "11213", "simple": { "limit": 10, "period": 60 } }
+  ]
+}
